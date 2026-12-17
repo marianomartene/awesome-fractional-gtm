@@ -105,6 +105,7 @@ endorsement, just a map of what's out there.
 - [Clay](https://clay.com) - the enrichment/orchestration tool that popularized the term "GTM engineer."
 - [Cognism](https://www.cognism.com) - B2B contact data with a GDPR-focused EMEA data set.
 - [HubSpot Breeze Intelligence](https://clearbit.com/) - formerly Clearbit; HubSpot acquired it and folded it into HubSpot as a Breeze Intelligence add-on, so it's now effectively HubSpot-only.
+- [Leadsets](https://www.leadsets.ai) - B2B contact data API and remote MCP server for AI agents, with search, enrichment and email verification.
 - [People Data Labs](https://www.peopledatalabs.com) - person and company data infrastructure provider used inside many enrichment waterfalls.
 - [RB2B](https://www.rb2b.com) - identifies anonymous US website visitors at the person level and pushes profiles to Slack.
 - [Warmly](https://www.warmly.ai) - broader visitor-identification and revenue-orchestration platform, company and person-level, with automated outbound plays.
