@@ -102,6 +102,7 @@ Well-known providers in the GTM/RevOps data stack. Inclusion here is not an
 endorsement, just a map of what's out there.
 
 - [Apollo.io](https://www.apollo.io) - combined B2B contact database and sales engagement platform.
+- [Autotouch AI](https://www.autotouch.ai) - AI-first B2B sales engagement platform combining Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and a hosted MCP server.
 - [Clay](https://clay.com) - the enrichment/orchestration tool that popularized the term "GTM engineer."
 - [Cognism](https://www.cognism.com) - B2B contact data with a GDPR-focused EMEA data set.
 - [HubSpot Breeze Intelligence](https://clearbit.com/) - formerly Clearbit; HubSpot acquired it and folded it into HubSpot as a Breeze Intelligence add-on, so it's now effectively HubSpot-only.
